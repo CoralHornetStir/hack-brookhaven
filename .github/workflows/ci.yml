@@ -1,0 +1,10 @@
+name: sh-c532c1829b
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# ggye-f28e
+# ktvz6e

@@ -1,0 +1,8 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.rb linguist-language=Ruby linguist-detectable=true
+*.rs linguist-language=Rust linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+# auhk-44f6
+# ybftrv

@@ -1,0 +1,11 @@
+{
+  "name": "hack-brookhaven",
+  "version": "0.2.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node report.js"
+  },
+  "rev": "w5q8-7a06"
+}
+# f2zhru

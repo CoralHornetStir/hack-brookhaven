@@ -1,0 +1,6 @@
+# hack-brookhaven gems (build c532-c1829b)
+source "https://rubygems.org"
+
+gem "minitest"
+# s6jp-21c0
+# xr6yb5

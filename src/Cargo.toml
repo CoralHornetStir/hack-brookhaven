@@ -1,0 +1,8 @@
+[package]
+name = "hack_brookhaven"
+version = "0.4.2"
+edition = "2021"
+
+[dependencies]
+# gpf6-ee84
+# tgs3ye

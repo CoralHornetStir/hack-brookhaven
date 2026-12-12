@@ -1,0 +1,16 @@
+{
+  "build": "c532-c1829b",
+  "stack": [
+    "ruby",
+    "javascript",
+    "rust"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 898,
+  "rev": "jfx9-866d"
+}
+# nj94r3
